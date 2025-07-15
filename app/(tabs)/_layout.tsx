@@ -1,11 +1,18 @@
 import { ThemeContext } from "@/context/ThemeContext";
 import Ionicons from "@expo/vector-icons/Ionicons";
-import { Tabs } from "expo-router";
-import { useContext } from "react";
+import { Tabs, useRouter } from "expo-router";
+import { useContext, useRef } from "react";
 import { View } from "react-native";
 
+export const unstable_settings = {
+  initialRouteName: "index",
+};
+
 export default function TabLayout() {
+  const router = useRouter();
   const { colors } = useContext(ThemeContext);
+
+  const isNavigating = useRef(false);
 
   return (
     <Tabs
@@ -44,13 +51,13 @@ export default function TabLayout() {
         options={{
           tabBarLabel: () => null,
           tabBarIconStyle: { marginTop: 6 },
-          tabBarIcon: ({ color }) => (
+          tabBarIcon: () => (
             <View
               style={{
                 width: 36,
                 height: 36,
                 borderRadius: 24,
-                backgroundColor: color,
+                backgroundColor: colors.tabBarActiveTint,
                 alignItems: "center",
                 justifyContent: "center",
               }}
@@ -58,6 +65,19 @@ export default function TabLayout() {
               <Ionicons name="add" size={24} color={colors.tabBar} />
             </View>
           ),
+        }}
+        listeners={{
+          tabPress: (e) => {
+            e.preventDefault();
+
+            if (isNavigating.current) return;
+            isNavigating.current = true;
+
+            router.push("/add-climb");
+            setTimeout(() => {
+              isNavigating.current = false;
+            }, 500);
+          },
         }}
       />
       <Tabs.Screen
