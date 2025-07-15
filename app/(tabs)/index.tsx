@@ -15,7 +15,7 @@ export default function Index() {
       <StatusBar style={theme === "light" ? "dark" : "light"} />
       <Text style={styles.text}>Current: {theme}</Text>
       <View style={styles.button}>
-        <Button title="Auto" onPress={() => setTheme("auto")} />
+        <Button title="Automatic" onPress={() => setTheme("automatic")} />
       </View>
       <View style={styles.button}>
         <Button title="Light" onPress={() => setTheme("light")} />

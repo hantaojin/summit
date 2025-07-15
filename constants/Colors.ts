@@ -4,7 +4,10 @@ export const lightColors = {
 
   tabBar: "#EEEEEE",
   tabBarActiveTint: "#161616",
-  tabBarInactiveTint: "#161616",
+  tabBarInactiveTint: "#909090",
+
+  fab: "#161616",
+  fabPlus: "#FFFFFF",
 };
 
 export const darkColors = {
@@ -13,7 +16,10 @@ export const darkColors = {
 
   tabBar: "#222222",
   tabBarActiveTint: "#E9E9E9",
-  tabBarInactiveTint: "#E9E9E9",
+  tabBarInactiveTint: "#757575",
+
+  fab: "#E9E9E9",
+  fabPlus: "#161616",
 };
 
 export type ThemeColors = typeof lightColors;

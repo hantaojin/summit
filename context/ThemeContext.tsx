@@ -3,7 +3,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, ReactNode, useEffect, useState } from "react";
 import { useColorScheme } from "react-native";
 
-type ThemeType = 'light' | 'dark' | 'auto';
+type ThemeType = 'light' | 'dark' | 'automatic';
 
 type ThemeContextProps = {
 	theme: ThemeType;
@@ -29,7 +29,7 @@ export const ThemeProvider = ({ children }: ThemeProviderProps) => {
 		const getTheme = async () => {
 			const savedTheme = await AsyncStorage.getItem('theme')
 
-			if (savedTheme === 'auto') {
+			if (savedTheme === 'automatic') {
 				setCurrentTheme(systemScheme === 'dark' ? 'dark' : 'light')
 			}
 			else if (savedTheme === 'light' || savedTheme === 'dark') {
@@ -44,7 +44,7 @@ export const ThemeProvider = ({ children }: ThemeProviderProps) => {
 	}, [systemScheme]);
 
 	const setTheme = async (newTheme: ThemeType) => {
-		if (newTheme === 'auto') {
+		if (newTheme === 'automatic') {
 			setCurrentTheme(systemScheme === 'dark' ? 'dark' : 'light')
 		}
 		else if (newTheme === 'light' || newTheme === 'dark') {
