@@ -4,7 +4,7 @@ import { useContext } from "react";
 import { StyleSheet, Text, View } from "react-native";
 import { EdgeInsets, useSafeAreaInsets } from "react-native-safe-area-context";
 
-export default function Add() {
+export default function AddClimb() {
   const { colors } = useContext(ThemeContext);
   const insets = useSafeAreaInsets();
   const styles = createStyles(colors, insets);
