@@ -19,14 +19,14 @@ function InnerRootLayout() {
     <SafeAreaProvider>
       <View style={{ flex: 1, backgroundColor: colors.background }}>
         <Stack
-					screenOptions={{
-						headerShown: false,
-						animation: "none",
-					}}
-				>
-					<Stack.Screen name="(tabs)" />
-					<Stack.Screen name="add-climb" />
-				</Stack>
+          screenOptions={{
+            headerShown: false,
+            animation: "none",
+          }}
+        >
+          <Stack.Screen name="(tabs)" />
+          <Stack.Screen name="add-climb" />
+        </Stack>
       </View>
     </SafeAreaProvider>
   );

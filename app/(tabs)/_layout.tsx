@@ -73,7 +73,7 @@ export default function TabLayout() {
             if (isNavigating.current) return;
             isNavigating.current = true;
 
-						router.push("/add-climb");
+            router.push("/add-climb");
             setTimeout(() => {
               isNavigating.current = false;
             }, 500);

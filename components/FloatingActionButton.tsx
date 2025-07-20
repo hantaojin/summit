@@ -11,8 +11,8 @@ type FloatingActionButtonProps = {
 export default function FloatingActionButton({
   onPress,
 }: FloatingActionButtonProps) {
-	const { colors } = useContext(ThemeContext);
-	const styles = createStyles(colors);
+  const { colors } = useContext(ThemeContext);
+  const styles = createStyles(colors);
 
   return (
     <Pressable
