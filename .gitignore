@@ -39,7 +39,4 @@ yarn-error.*
 # VSCode
 .vscode/
 
-# Prettier
-.prettierignore
-
 app-example

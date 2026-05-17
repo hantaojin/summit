@@ -2,7 +2,7 @@ import { ThemeColors } from "@/constants/Colors";
 import { ThemeContext } from "@/context/ThemeContext";
 import * as schema from "@/db/schema";
 import { lists } from "@/db/schema";
-import { useLiveQuery, drizzle } from "drizzle-orm/expo-sqlite";
+import { drizzle, useLiveQuery } from "drizzle-orm/expo-sqlite";
 import { useSQLiteContext } from "expo-sqlite";
 import { useContext } from "react";
 import { StyleSheet, Text, View } from "react-native";
@@ -16,7 +16,7 @@ export default function Stats() {
   const insets = useSafeAreaInsets();
   const styles = createStyles(colors, insets);
 
-	const { data } = useLiveQuery(drizzleDb.select().from(lists));
+  const { data } = useLiveQuery(drizzleDb.select().from(lists));
 
   return (
     <View style={styles.mainContainer}>

@@ -1,6 +1,6 @@
 import { Image, StyleSheet, Text, View } from "react-native";
 
-const Logo = require("@/assets/images/favicon.png");
+const Logo = require("../../assets/images/favicon.png");
 
 export default function TopAppBar() {
   return (

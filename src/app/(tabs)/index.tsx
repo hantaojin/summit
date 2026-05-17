@@ -1,9 +1,9 @@
-import { StyleSheet, Text, View, Button } from "react-native";
-import { StatusBar } from "expo-status-bar";
 import { ThemeColors } from "@/constants/Colors";
-import { useContext } from "react";
 import { ThemeContext } from "@/context/ThemeContext";
-import { useSafeAreaInsets, EdgeInsets } from "react-native-safe-area-context";
+import { StatusBar } from "expo-status-bar";
+import { useContext } from "react";
+import { Button, StyleSheet, Text, View } from "react-native";
+import { EdgeInsets, useSafeAreaInsets } from "react-native-safe-area-context";
 
 export default function Index() {
   const { theme, colors, setTheme } = useContext(ThemeContext);

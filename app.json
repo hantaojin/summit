@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Summit",
-    "slug": "Summit",
+    "slug": "summit",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -19,7 +19,8 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
-      }
+      },
+      "package": "com.hantaojin.summit"
     },
     "web": {
       "bundler": "metro",
@@ -48,6 +49,12 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "ff9e7329-90cb-486d-bea7-36737167b5a7"
+      }
     }
   }
 }
